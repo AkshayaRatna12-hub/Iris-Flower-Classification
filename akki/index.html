@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Safe Payment Tips</title>
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f7fb;
+      color:#222;
+    }
+
+    header{
+      background:linear-gradient(to right,#0f172a,#1e3a8a);
+      color:white;
+      text-align:center;
+      padding:40px 20px;
+    }
+
+    header h1{
+      font-size:42px;
+      margin-bottom:10px;
+    }
+
+    header p{
+      font-size:18px;
+    }
+
+    .container{
+      width:90%;
+      max-width:1200px;
+      margin:auto;
+      padding:40px 0;
+    }
+
+    .section-title{
+      text-align:center;
+      font-size:32px;
+      margin-bottom:40px;
+      color:#0f172a;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:white;
+      padding:25px;
+      border-radius:15px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-8px);
+    }
+
+    .card i{
+      font-size:45px;
+      color:#2563eb;
+      margin-bottom:15px;
+    }
+
+    .card h3{
+      margin-bottom:10px;
+      color:#111827;
+    }
+
+    .card p{
+      line-height:1.6;
+      color:#555;
+    }
+
+    .warning{
+      background:#fee2e2;
+      border-left:6px solid red;
+    }
+
+    .safe{
+      background:#dcfce7;
+      border-left:6px solid green;
+    }
+
+    .tips-list{
+      margin-top:15px;
+    }
+
+    .tips-list li{
+      margin-bottom:10px;
+      list-style:none;
+    }
+
+    .tips-list li i{
+      font-size:18px;
+      margin-right:10px;
+    }
+
+    footer{
+      background:#0f172a;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+    @media(max-width:768px){
+
+      header h1{
+        font-size:30px;
+      }
+
+      .section-title{
+        font-size:26px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Safe Payment Tips</h1>
+    <p>Stay Safe While Shopping Online</p>
+  </header>
+
+  <div class="container">
+
+    <h2 class="section-title">Online Payment Safety</h2>
+
+    <div class="cards">
+
+      <div class="card safe">
+        <i class="fas fa-lock"></i>
+        <h3>Check HTTPS</h3>
+        <p>
+          Always check for HTTPS and the lock icon before making payments online.
+        </p>
+      </div>
+
+      <div class="card safe">
+        <i class="fas fa-credit-card"></i>
+        <h3>Use Trusted Payment Methods</h3>
+        <p>
+          Use UPI, credit cards, debit cards, or secure payment gateways.
+        </p>
+      </div>
+
+      <div class="card safe">
+        <i class="fas fa-mobile-screen"></i>
+        <h3>Enable OTP & 2FA</h3>
+        <p>
+          Activate OTP verification and two-factor authentication for extra security.
+        </p>
+      </div>
+
+      <div class="card warning">
+        <i class="fas fa-triangle-exclamation"></i>
+        <h3>Never Share OTP</h3>
+        <p>
+          Never share OTP, CVV, passwords, or UPI PIN with anyone.
+        </p>
+      </div>
+
+      <div class="card warning">
+        <i class="fas fa-wifi"></i>
+        <h3>Avoid Public Wi-Fi</h3>
+        <p>
+          Avoid making payments using public Wi-Fi networks.
+        </p>
+      </div>
+
+      <div class="card warning">
+        <i class="fas fa-globe"></i>
+        <h3>Beware of Fake Websites</h3>
+        <p>
+          Avoid websites with huge discounts, poor design, and no contact details.
+        </p>
+      </div>
+
+    </div>
+
+    <br><br>
+
+    <h2 class="section-title">Quick Safety Checklist</h2>
+
+    <div class="card">
+      <ul class="tips-list">
+
+        <li>
+          <i class="fas fa-check-circle" style="color:green;"></i>
+          Verify website URL carefully
+        </li>
+
+        <li>
+          <i class="fas fa-check-circle" style="color:green;"></i>
+          Read customer reviews
+        </li>
+
+        <li>
+          <i class="fas fa-check-circle" style="color:green;"></i>
+          Use strong passwords
+        </li>
+
+        <li>
+          <i class="fas fa-check-circle" style="color:green;"></i>
+          Save transaction receipts
+        </li>
+
+        <li>
+          <i class="fas fa-check-circle" style="color:green;"></i>
+          Monitor bank statements regularly
+        </li>
+
+      </ul>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>© 2026 Safe Shopping Awareness Project</p>
+  </footer>
+
+</body>
+</html>
